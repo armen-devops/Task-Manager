@@ -5,7 +5,7 @@ It is not an HTML/web application.
 
 ## Screenshot
 
-[Task_Manager_Photo!](screenshots/Modern_Dark_Task_Manager_Performance_Dashboard.png)
+![Task_Manager_Photo](screenshots/Modern_Dark_Task_Manager_Performance_Dashboard.png)
 
 ## Features
 - Live process list: name, PID, CPU, memory, status, user
