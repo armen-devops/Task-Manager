@@ -1,0 +1,6 @@
+venv/
+.vscode/
+__pycache__
+*.py[cod]
+modules/__init__.py
+ui/__init__.py
