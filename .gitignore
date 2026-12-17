@@ -1,6 +1,6 @@
 venv/
 .vscode/
-__pycache__
+**/__init__.py
+**/__pycache__
+__pycache__/
 *.py[cod]
-modules/__init__.py
-ui/__init__.py
